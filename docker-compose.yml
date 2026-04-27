@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+  shapmap:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: shapmap-workflow:latest
+    volumes:
+      - ../testMVP/data:/data/input:ro
+      - ../testMVP/actual:/data/output
+    environment:
+      - R_LIBS_USER=/usr/local/lib/R/library
+    restart: "no"

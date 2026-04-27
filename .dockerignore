@@ -1,0 +1,9 @@
+.git
+.gitignore
+.obsidian/
+testMVP/
+output/
+wiki/
+*.log
+*.md
+!README.md
